@@ -51,7 +51,7 @@ section { position: relative; padding: 96px 0; }
 .lila { background: var(--lila); }
 
 h1, h2, h3 { font-family: var(--f-display); font-weight: 400; text-transform: uppercase; line-height: .9; letter-spacing: -.005em; margin: 0; }
-h2 { font-size: clamp(3.4rem, 13vw, 9.5rem); line-height: .94; }
+h2 { font-size: clamp(3.4rem, 13vw, 9.5rem); line-height: 1.14; } /* 1.14: Anton má dĺžne a mäkčene vysoko (~1.1em nad účiarím), pri menšom riadkovaní druhý riadok (TÍM, PREDÁVA) zasahuje do prvého */
 h3 { font-size: 1.9rem; }
 p { margin: 0 0 1em; }
 
@@ -219,7 +219,7 @@ mark.brush {
 .hero__inner { display: grid; gap: 22px; }
 .hero__logo { justify-self: start; font-size: 3.4rem; transform: rotate(-5deg); margin-bottom: 6px; }
 .hero__labels { display: flex; flex-wrap: wrap; gap: 8px; }
-.hero__title { font-size: clamp(3.9rem, 17.5vw, 13.5rem); line-height: .95; }
+.hero__title { font-size: clamp(3.9rem, 17.5vw, 13.5rem); line-height: 1.14; } /* rovnako ako h2: dĺžeň v NÁŠ nesmie pretínať TVOJ */
 .hero__title .spray { font-size: .92em; }
 /* small keyword line inside the h1 (for Google), styled like a label */
 .hero__kicker { display: block; margin-bottom: 14px; font: 700 .78rem/1.3 var(--f-body); letter-spacing: .16em; color: var(--ink); }
@@ -241,6 +241,8 @@ mark.brush {
 
 /* ---------- section head ---------- */
 .sec-head { display: grid; gap: 18px; margin-bottom: 48px; }
+/* miesto nad nadpisom pre mäkčene a dĺžne (Č, Š, Í), aby nezasahovali do rotovaného markeru; v em, takže sedí pri každej veľkosti */
+.sec-head h2 { padding-top: .2em; }
 .sec-head__top { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
 .lead { font-size: 1.1rem; max-width: 36rem; margin: 0; }
 .light .lead { color: var(--muted-l); }
