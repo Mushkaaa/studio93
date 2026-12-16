@@ -88,7 +88,7 @@ const startTrackers = c => {
     ttq.page();
   }
 };
-// trackers set their cookies on the main domain (.studio93liptov.sk) — remove them on every level
+// trackers set their cookies on the main domain (.studio93.sk) — remove them on every level
 const clearTrackerCookies = () => {
   const host = location.hostname, main = host.split('.').slice(-2).join('.');
   document.cookie.split(';').map(s => s.split('=')[0].trim())

@@ -1,6 +1,6 @@
 ErrorDocument 404 /404.html
 
-# One address for the whole site: https://studio93liptov.sk/ (no www, no /index.html).
+# One address for the whole site: https://studio93.sk/ (no www, no /index.html).
 # If the site stops loading with a "too many redirects" error, delete this whole block.
 <IfModule mod_rewrite.c>
   RewriteEngine On

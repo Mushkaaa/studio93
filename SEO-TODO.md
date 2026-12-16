@@ -66,22 +66,22 @@ Fill in the blanks, tick what's done, and send this file back to Claude.
   - The old `.jpg` images (`assets/about-1.jpg`, `assets/about-2.jpg`, `assets/reels/*.jpg`) are no longer used and can be deleted on the server
 - [ ] Check the redirects (run in a terminal, or ask Claude to):
   ```
-  curl -sI http://studio93liptov.sk/ | head -3
-  curl -sI http://www.studio93liptov.sk/ | head -3
-  curl -sI https://www.studio93liptov.sk/ | head -3
-  curl -sI https://studio93liptov.sk/index.html | head -3
-  curl -sI https://studio93liptov.sk/ | head -3
+  curl -sI http://studio93.sk/ | head -3
+  curl -sI http://www.studio93.sk/ | head -3
+  curl -sI https://www.studio93.sk/ | head -3
+  curl -sI https://studio93.sk/index.html | head -3
+  curl -sI https://studio93.sk/ | head -3
   ```
-  The first four must show `301` and `Location: https://studio93liptov.sk/`. The last must show `200`.
+  The first four must show `301` and `Location: https://studio93.sk/`. The last must show `200`.
   **If the site stops loading (redirect loop):** delete the `<IfModule mod_rewrite.c>` block from `.htaccess` and tell Claude.
-- [ ] Check the structured data: paste https://studio93liptov.sk/ into [search.google.com/test/rich-results](https://search.google.com/test/rich-results) and [validator.schema.org](https://validator.schema.org/); both should show no errors
-- [ ] Run [pagespeed.web.dev](https://pagespeed.web.dev/) on https://studio93liptov.sk/ (mobile and desktop) and send the results to Claude
+- [ ] Check the structured data: paste https://studio93.sk/ into [search.google.com/test/rich-results](https://search.google.com/test/rich-results) and [validator.schema.org](https://validator.schema.org/); both should show no errors
+- [ ] Run [pagespeed.web.dev](https://pagespeed.web.dev/) on https://studio93.sk/ (mobile and desktop) and send the results to Claude
 
 ---
 
 ## 3. Off-site (outside the code, only you can do these)
 
-- [ ] **Google Search Console**: verify the domain, submit `https://studio93liptov.sk/sitemap.xml`, request indexing of the homepage
+- [ ] **Google Search Console**: verify the domain, submit `https://studio93.sk/sitemap.xml`, request indexing of the homepage
 - [ ] **Google Business Profile**: category (e.g. "Marketing agency" / "Social media agency"), service area Liptov, photos, website link, ask clients for reviews
 - [ ] **Business listings**: firmy.sk, zoznam.sk, with the same name, address and phone everywhere
 - [ ] **Social bios**: website link in the Instagram, Facebook and TikTok bios

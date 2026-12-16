@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://studio93liptov.sk/sitemap.xml
+Sitemap: https://studio93.sk/sitemap.xml
