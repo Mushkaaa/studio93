@@ -573,16 +573,31 @@
           </div>
         </div>
 
-        <!-- PLACEHOLDER: názvy sú dočasné — nahraď jednofarebnými logami (SVG/PNG) v rovnakej veľkosti -->
+        <!-- stena log: nekonečný pás. Druhý <ul> je kópia pre plynulú slučku (aria-hidden). Drevenica u Kováčov zatiaľ nemá logo — je ako text -->
         <div class="clients reveal">
           <p class="label" data-en="They worked with us">Spolupracovali s nami</p>
-          <ul class="clients__list">
-            <li>Panduvia</li>
-            <li>Kovoliptov</li>
-            <li>Barbershop</li>
-            <li>Drevenica u Kováčov</li>
-            <li><a href="https://www.vila27.sk/" target="_blank" rel="noopener">Vila27</a></li>
-          </ul>
+          <div class="clients__marquee">
+            <div class="clients__track">
+              <ul class="clients__list">
+                <li><img class="clients__logo" src="assets/clients/swissotel.svg" width="200" height="75" alt="Swissôtel Resort Damian Jasná" loading="lazy"></li>
+                <li><img class="clients__logo clients__logo--crest" src="assets/clients/mfk-ruzomberok.svg" width="179" height="252" alt="MFK Ružomberok" loading="lazy"></li>
+                <li><img class="clients__logo" src="assets/clients/panduvia.svg" width="1031" height="279" alt="Panduvia" loading="lazy"></li>
+                <li><img class="clients__logo" src="assets/clients/kovoliptov.svg" width="980" height="420" alt="Kovoliptov" loading="lazy"></li>
+                <li><img class="clients__logo" src="assets/clients/monsignor-barber.svg" width="332" height="98" alt="Monsignor Barber" loading="lazy"></li>
+                <li><a href="https://www.vila27.sk/" target="_blank" rel="noopener"><img class="clients__logo" src="assets/clients/vila27.svg" width="390" height="110" alt="Vila 27" loading="lazy"></a></li>
+                <li class="clients__text">Drevenica u Kováčov</li>
+              </ul>
+              <ul class="clients__list" aria-hidden="true">
+                <li><img class="clients__logo" src="assets/clients/swissotel.svg" width="200" height="75" alt="" loading="lazy"></li>
+                <li><img class="clients__logo clients__logo--crest" src="assets/clients/mfk-ruzomberok.svg" width="179" height="252" alt="" loading="lazy"></li>
+                <li><img class="clients__logo" src="assets/clients/panduvia.svg" width="1031" height="279" alt="" loading="lazy"></li>
+                <li><img class="clients__logo" src="assets/clients/kovoliptov.svg" width="980" height="420" alt="" loading="lazy"></li>
+                <li><img class="clients__logo" src="assets/clients/monsignor-barber.svg" width="332" height="98" alt="" loading="lazy"></li>
+                <li><a href="https://www.vila27.sk/" target="_blank" rel="noopener" tabindex="-1"><img class="clients__logo" src="assets/clients/vila27.svg" width="390" height="110" alt="" loading="lazy"></a></li>
+                <li class="clients__text">Drevenica u Kováčov</li>
+              </ul>
+            </div>
+          </div>
         </div>
       </div>
     </section>
